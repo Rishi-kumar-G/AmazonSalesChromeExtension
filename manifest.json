@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AmazonSales",
+  "version": "2.2",
+  "description": "For best amazon sales",
+  "permissions": [
+    "storage" 
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

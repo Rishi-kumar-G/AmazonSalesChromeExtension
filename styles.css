@@ -1,0 +1,99 @@
+/* styles.css */
+
+#gemini-solve-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 2147483647;
+    padding: 10px 20px;
+    /* Highly transparent light whitish-gray background */
+    background-color: rgba(245, 245, 245, 0.071);
+    /* Light gray text */
+    color: #99999915;
+    border: 1px solid rgba(200, 200, 200, 0.052);
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Very subtle, faint shadow just to define edges */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    /* Optional: adds a slight blur behind it (frosted glass effect) */
+    backdrop-filter: blur(2px);
+    /* opacity: 0.1; */
+}
+
+#gemini-solve-btn:hover {
+    /* Slightly less transparent on hover so you know you can click it */
+    background-color: rgba(245, 245, 245, 0.85);
+    color: #666;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#gemini-result-div {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 350px;
+    max-height: 500px;
+    /* Very pale, semi-transparent background */
+    background: rgba(255, 255, 255, 0.15);
+    /* Frosted glass effect so text is readable but background is still visible underneath */
+    backdrop-filter: blur(8px);
+    padding: 20px;
+    border-radius: 12px;
+    /* Extremely faint shadow */
+    box-shadow: 0 5px 30px rgba(0,0,0,0.02);
+    z-index: 2147483647;
+    /* Faint border */
+    border: 1px solid rgba(230, 230, 230, 0.5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    transition: opacity 0.3s ease;
+    color: rgba(128, 128, 128, 0.2);
+}
+
+#gemini-content {
+    flex-grow: 1;
+    overflow-y: auto;
+    margin-right: 5px;
+    max-height: 450px;
+    /* Thin, light scrollbar for webkit browsers */
+    scrollbar-width: thin;
+    scrollbar-color: #d0d0d0 transparent;
+}
+
+/* Styling scrollbars for Chrome/Edge to be subtle */
+#gemini-content::-webkit-scrollbar {
+    width: 6px;
+}
+#gemini-content::-webkit-scrollbar-thumb {
+    background-color: rgba(200, 200, 200, 0.2);
+    border-radius: 10px;
+}
+
+#gemini-status {
+    font-size: 15px;
+    line-height: 1.6;
+    /* Light gray text color instead of black */
+    color: #77777711; 
+    white-space: pre-wrap;
+}
+
+#gemini-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    /* Very faint close button color */
+    color: #cccccc26;
+    transition: color 0.2s;
+}
+
+#gemini-close:hover {
+    color: #999;
+}
